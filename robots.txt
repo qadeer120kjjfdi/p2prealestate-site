@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://p2prealestate.com/sitemap.xml
+Sitemap: https://p2prealstate.com/sitemap.xml
