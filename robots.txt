@@ -1,0 +1,5 @@
+# replace with real domain
+User-agent: *
+Allow: /
+
+Sitemap: https://p2prealestate.com/sitemap.xml
